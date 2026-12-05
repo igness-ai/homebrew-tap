@@ -1,19 +1,19 @@
 class Blaze < Formula
   desc "Salesforce AI DevOps Agent CLI"
   homepage "https://github.com/igness-ai/blaze-cli"
-  version "0.15.0"
+  version "0.16.0"
   license :cannot_represent
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/igness-ai/blaze-cli/releases/download/v0.15.0/blaze-v0.15.0-aarch64-apple-darwin.tar.gz"
-    sha256 "8136693ea59d29aefd2b3dfa22c7a5f0cd455e0229de3b70b9f60a7e4dc0a5f7"
+    url "https://github.com/igness-ai/blaze-cli/releases/download/v0.16.0/blaze-v0.16.0-aarch64-apple-darwin.tar.gz"
+    sha256 "c2ec403c8128c0f99e4fe45b1b7d518aa5541ac99da96677fbdf30c1654d9f38"
   end
 
   on_intel do
-    url "https://github.com/igness-ai/blaze-cli/releases/download/v0.15.0/blaze-v0.15.0-x86_64-apple-darwin.tar.gz"
-    sha256 "de27c6cf211a54f37f8b2fb71a89a73f0477595e79d090673e623fbf71476195"
+    url "https://github.com/igness-ai/blaze-cli/releases/download/v0.16.0/blaze-v0.16.0-x86_64-apple-darwin.tar.gz"
+    sha256 "21f8a1917d7a2425d7298af7aaba121aba30a6b2440cf2fcbc56ed4185ce95ed"
   end
 
   def install
